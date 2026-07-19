@@ -1,4 +1,4 @@
-streamlit==1.38.0
+streamlit>=1.49.0
 chromadb==0.5.3
 duckduckgo-search==4.4.1
 sentence-transformers==3.2.1
