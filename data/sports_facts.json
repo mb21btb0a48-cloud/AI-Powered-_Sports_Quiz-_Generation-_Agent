@@ -1,0 +1,27 @@
+[
+  {
+    "id": "1",
+    "sport": "Football",
+    "fact": "The FIFA World Cup was first held in 1930 and was won by Uruguay."
+  },
+  {
+    "id": "2",
+    "sport": "Cricket",
+    "fact": "The first official Test match was played in 1877 between Australia and England."
+  },
+  {
+    "id": "3",
+    "sport": "Basketball",
+    "fact": "The NBA was founded in 1946 and initially began as the Basketball Association of America."
+  },
+  {
+    "id": "4",
+    "sport": "Tennis",
+    "fact": "The four Grand Slam tournaments are the Australian Open, French Open, Wimbledon, and the US Open."
+  },
+  {
+    "id": "5",
+    "sport": "Olympics",
+    "fact": "The modern Olympic Games were first held in Athens, Greece, in 1896."
+  }
+]
